@@ -1,0 +1,2 @@
+Watching this intro video (_React Styled Components (Next Level CSS?) - https://www.youtube.com/watch?v=3SpAg5tr7Ws_) to styled components in React, here are my takeaways so far:
+* The list of benefits are here https://styled-components.com/docs/basics#motivation, but generally include... prevention of class name overwriting, only loading code for components that are USED (instead of a giant CSS file with dead references), deleting irrelevant CSS (since the styling is tied to each component), not have CSS files hiding all over the place
